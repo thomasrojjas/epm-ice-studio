@@ -1,0 +1,47 @@
+{
+  "cutoff_date": "2026-09-14",
+  "consumos": {
+    "total_lecturas_horarias": 249450,
+    "hogares_unicos": 22,
+    "rango_fechas_ami": [
+      "2025-04-04 12:00",
+      "2026-09-28 18:00"
+    ],
+    "topologias": {
+      "Bifásico 120V": 19,
+      "Monofásico 220V": 3
+    },
+    "hogares_con_solar": [
+      "H15"
+    ],
+    "hogares_historia_corta_lt_10000h": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H06",
+      "H19",
+      "H22"
+    ]
+  },
+  "facturas": {
+    "total_facturas": 345,
+    "facturas_con_concepts_triplicados": 345,
+    "facturas_por_estado": {
+      "Pagada": 268,
+      "Pendiente": 50,
+      "Cancelada": 27
+    },
+    "tasa_mora_global_facturas": 0.4969
+  },
+  "mora_corte": {
+    "total_facturas_en_mora": 32,
+    "hogares_en_mora_corte": 12,
+    "peor_hogar_mora": {
+      "id_service": "H15",
+      "facturas_mora_corte": 14,
+      "max_dias_mora_corte": 453,
+      "prom_dias_mora_corte": 231.14285714285714
+    }
+  }
+}

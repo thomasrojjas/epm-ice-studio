@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "fuentes": [
+      "epm.com.co (Energía Prepago, EPM a tu puerta, Solución Solar Integral, Somos Grupo EPM)",
+      "CREG (Resoluciones 015 de 2018, 199 de 2019, 174 de 2021)",
+      "UPME (Resolución 355 de 2004 - Consumo de Subsistencia) y Ley 142 de 1994",
+      "Decreto 2236 de 2023 (Comunidades Energéticas)",
+      "XM / SIN Colombia (Fenómeno de El Niño y embalses)"
+    ],
+    "ultima_actualizacion": "2026"
+  },
+  "topics": [
+    {
+      "id": "energia_prepago_epm",
+      "titulo": "Energía Prepago EPM (PREPAGO)",
+      "keywords": ["prepago", "mora", "recarga", "pin", "deuda", "precarga", "comodato", "890115"],
+      "contenido": {
+        "que_es": "Modalidad de energía de EPM que permite pagar kWh por adelantado según la capacidad de pago diaria o semanal del hogar.",
+        "como_funciona": [
+          "EPM instala sin costo inicial un medidor prepago en comodato y un teclado/display dentro del hogar.",
+          "El usuario compra recargas (desde montos bajos) en web EPM/PSE o puntos aliados (GANA, Baloto, PTM) y recibe un PIN de 20 dígitos.",
+          "Ofrece Precarga de emergencia ('por la vida', ~4.000 COP) vía web o SMS al 890115 cuando se agota el saldo en noche o festivo; se descuenta en la siguiente recarga."
+        ],
+        "beneficios": [
+          "Mantiene las tarifas reguladas y los subsidios de estratos 1, 2 y 3.",
+          "Permite financiar deudas anteriores de energía destinando un porcentaje pequeño de cada recarga al abono de la deuda.",
+          "Elimina intereses de mora futuros y empodera el control presupuestal (suele inducir ahorro conductual del 8-12%)."
+        ],
+        "requisitos": "Formulario de solicitud, documento de identidad, identificación del inmueble, acuerdo de pago/pagaré si hay refinanciación de deuda, y viabilidad técnica de EPM."
+      }
+    },
+    {
+      "id": "epm_a_tu_puerta",
+      "titulo": "EPM a tu puerta (EPM_A_TU_PUERTA)",
+      "keywords": ["puerta", "asistencia", "reparacion", "electrodomesticos", "nevera", "lavadora", "redes", "suscripcion", "14240"],
+      "contenido": {
+        "que_es": "Programa de servicios técnicos para el hogar (instalación, mantenimiento y reparación de electro/gasodomésticos y redes internas) y suscripción de Asistencia Hogar 24/7.",
+        "tarifas_referencia": "Asistencia Hogar 24/7: $14.240 COP/mes (IVA incluido), cobrado directamente en la factura EPM, sin cláusula de permanencia.",
+        "coberturas": [
+          "Daños eléctricos y fugas de agua en redes internas.",
+          "Reparación y mantenimiento de electrodomésticos y gasodomésticos.",
+          "Emergencias 24/7 los 365 días del año."
+        ],
+        "canales_solicitud": "Web oficial epm.com.co/epmatupuerta, WhatsApp oficial de EPM o línea de atención 604 44 44 800."
+      }
+    },
+    {
+      "id": "solar_y_somos_epm",
+      "titulo": "Solución Solar Integral, Solar + Baterías y Financiación Somos (SOLAR / SOLAR_BATERIAS)",
+      "keywords": ["solar", "paneles", "baterias", "somos", "credisomos", "financiacion", "factura", "techo"],
+      "contenido": {
+        "que_es": "Servicio llave en mano de EPM que incluye estudio, diseño, instalación certificada de paneles e inversores, trámite de conexión como autogenerador ante el Operador de Red, mantenimiento preventivo anual y app de monitoreo.",
+        "financiacion_somos": "Financiable hasta el 100% mediante Crédito Somos / CrediSomos Eco de Grupo EPM, con cuotas diferidas directamente en la factura de servicios públicos (reduce barrera de capital inicial).",
+        "requisitos": "Servicio pospago tradicional de EPM (no prepago básico), techo apto con buena exposición solar (no asbesto-cemento antiguo ni zinc frágil) y autorización del propietario si es arrendado.",
+        "solar_baterias": "Agrega almacenamiento para desplazar energía generada en horas solares (9 a.m.–3 p.m.) hacia el pico nocturno (6 p.m.–9 p.m.) y dar respaldo ante caídas de tensión."
+      }
+    },
+    {
+      "id": "solar_comunitaria_vpp",
+      "titulo": "Solar Comunitaria (VPP) y Comunidades Energéticas (SOLAR_COMUNITARIA)",
+      "keywords": ["comunitaria", "vpp", "decreto 2236", "planta virtual", "respuesta demanda", "arrendatario", "sin techo"],
+      "contenido": {
+        "que_es": "Participación en una planta solar virtual o comunidad energética y programas de respuesta de la demanda sin necesidad de instalar paneles en el techo de la vivienda.",
+        "marco_legal": "Respaldado en Colombia por el Decreto 2236 de 2023 (Ley 2294 de 2023), que habilita Comunidades Energéticas solares para hogares vulnerables (estratos 1–3) incluso con apoyo de financiación pública.",
+        "cuando_recomendar": "Ideal para hogares subsidiados E1–E3, arrendatarios o viviendas sin techo apto que presentan alta concentración en hora pico (6–9 p.m.) y buen potencial de respuesta de la demanda durante El Niño."
+      }
+    },
+    {
+      "id": "regulacion_reactiva_creg015",
+      "titulo": "Energía Reactiva en Exceso — Resolución CREG 015 de 2018 y CREG 199 de 2019",
+      "keywords": ["reactiva", "creg 015", "creg 199", "factor de potencia", "factor m", "50%", "capacitiva", "inductiva", "motores"],
+      "contenido": {
+        "regla_50_pct": "Se evalúa hora a hora: si la energía reactiva inductiva (kVArh) supera el 50% de la energía activa (kWh) en esa hora (equivalente a Factor de Potencia < ~0.894), el exceso se cobra en factura.",
+        "reactiva_capacitiva": "Toda energía reactiva capacitiva inyectada a la red se cobra al 100%.",
+        "factor_multiplicador_m": "Si hay excesos más de 10 días calendario en el mes, aplica el factor punitivo M que inicia en 1 y puede escalar progresivamente hasta 12x por reincidencia mensual. Solo se reinicia a M=1 tras 3 meses consecutivos sin excesos.",
+        "causa_en_hogares": "Suele originarse por motores viejos/ineficientes (compresores de nevera, lavadoras, bombas), desbalances en redes internas o inversores solares mal configurados (como se observa en el hogar H15)."
+      }
+    },
+    {
+      "id": "regulacion_autogeneracion_creg174",
+      "titulo": "Autogeneración a Pequeña Escala (AGPE) — Resolución CREG 174 de 2021 (Exc1 y Exc2)",
+      "keywords": ["creg 174", "autogeneracion", "excedentes", "exc1", "exc2", "h15", "bidireccional", "bolsa"],
+      "contenido": {
+        "alcance": "Regula la conexión y liquidación comercial de autogeneradores a pequeña escala (hasta 1 MW) mediante medidor bidireccional.",
+        "exc1": "Excedentes tipo 1 (energía inyectada <= energía importada de la red en el mes): se permutan como créditos de energía reconociendo generación y pérdidas.",
+        "exc2": "Excedentes tipo 2 (energía inyectada > energía importada): se remuneran al precio horario de la bolsa de energía operada por XM, que durante El Niño se eleva significativamente."
+      }
+    },
+    {
+      "id": "subsidios_y_consumo_subsistencia",
+      "titulo": "Consumo de Subsistencia (UPME Res. 355/2004) y Subsidios Estratos 1-3 (Ley 142/1994)",
+      "keywords": ["subsistencia", "130", "173", "subsidio", "estrato", "tarifa plena", "ley 142", "upme"],
+      "contenido": {
+        "topes_subsistencia": "130 kWh/mes para municipios a >= 1.000 msnm (como Medellín / Valle de Aburrá) y 173 kWh/mes para municipios a < 1.000 msnm (climas cálidos).",
+        "porcentajes_subsidio": "Estrato 1: hasta 60%; Estrato 2: hasta 50%; Estrato 3: hasta 15%. Estratos 5 y 6 pagan contribución del 20%.",
+        "impacto_economico_ahorro": "Regla clave: el subsidio SOLO cubre hasta el tope de subsistencia (130 kWh/mes). Cada kWh consumido por encima de ese umbral paga TARIFA PLENA sin descuento. Por eso, reducir un hogar de 180 a 130 kWh/mes genera un alivio proporcionalmente mucho mayor en la factura mensual."
+      }
+    },
+    {
+      "id": "fenomeno_el_nino_epm_xm",
+      "titulo": "Fenómeno de El Niño, Embalses EPM y Sistema Eléctrico Colombiano (XM)",
+      "keywords": ["nino", "embalses", "agua", "hidroelectrica", "xm", "bolsa", "pico", "termica", "recurso hidrico"],
+      "contenido": {
+        "contexto_sin": "La matriz eléctrica de Colombia depende mayoritariamente de generación hidroeléctrica (~70%). Durante el Fenómeno de El Niño disminuyen las lluvias y aportes a embalses (incluidos los sistemas hidroeléctricos operados por Grupo EPM), subiendo el precio en bolsa (XM) y obligando a encender plantas térmicas más costosas y contaminantes.",
+        "palancas_residenciales": [
+          "Reducir carga permanente 24/7 (neveras viejas, standby) ahorra energía base todos los días.",
+          "Desplazar consumo fuera del pico residencial (6 p.m.–9 p.m.) evita despacho térmico marginal costoso.",
+          "Cada kWh ahorrado en centrales hidroeléctricas de alto salto preserva ~1.2 m³ de agua en embalses y evita ~0.35 kg de CO₂ de respaldo térmico."
+        ]
+      }
+    },
+    {
+      "id": "nuevos_negocios_propuestos",
+      "titulo": "Nuevos Negocios EPM propuestos desde los datos (RENUEVA_EPM y RETO_PICO_AMI)",
+      "keywords": ["renueva", "reto pico", "nuevo negocio", "innovacion", "ami", "nevera", "whatsapp"],
+      "contenido": {
+        "renueva_epm": "Plan Renueva EPM: recambio de neveras/lavadoras ineficientes financiado en factura vía CrediSomos Eco para hogares subsidiados (E1-E3) con alta carga base (>40%) y reactiva en exceso (>13%). La cuota se compensa parcialmente con el ahorro en kWh sobre tarifa plena y la eliminación de cobros por reactiva.",
+        "reto_pico_ami": "Reto Ahorra en Pico (AMI): programa de incentivos/bonificaciones en factura aprovechando los medidores inteligentes AMI ya instalados para premiar a los hogares que reduzcan su consumo entre 6 p.m. y 9 p.m. durante alertas de El Niño."
+      }
+    }
+  ]
+}

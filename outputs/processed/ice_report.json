@@ -1,0 +1,36 @@
+{
+  "weights": {
+    "sub_eficiencia": 0.3,
+    "sub_pico": 0.25,
+    "sub_calidad": 0.2,
+    "sub_pago": 0.25
+  },
+  "justificacion_pesos": {
+    "sub_eficiencia": "30% — Mayor peso por ser la palanca directa de ahorro de kWh y protección hídrica ante El Niño.",
+    "sub_pico": "25% — Clave para reducir despacho térmico costoso en la franja crítica 6 p.m.–9 p.m.",
+    "sub_calidad": "20% — Penaliza excesos de energía reactiva que generan sobrecostos en factura y estrés en red.",
+    "sub_pago": "25% — Integra la probabilidad de mora del modelo supervisado y la sostenibilidad comercial de EPM."
+  },
+  "sensibilidad_ranking": {
+    "spearman_vs_pesos_iguales": 0.9904,
+    "spearman_vs_pesos_entropia": 0.9644,
+    "pesos_entropia_referencia": {
+      "sub_eficiencia": 0.1993,
+      "sub_pico": 0.2244,
+      "sub_calidad": 0.3038,
+      "sub_pago": 0.2725
+    }
+  },
+  "resumen_global": {
+    "ice_promedio": 64.6,
+    "ice_mediana": 66.9,
+    "ice_min": 32.6,
+    "ice_max": 75.8,
+    "distribucion_bandas": {
+      "Bueno": 17,
+      "En observación": 3,
+      "Excelente": 1,
+      "Crítico": 1
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "algoritmo_seleccionado": "KMeans (k=4)",
+  "features": [
+    "cons_mensual_norm_kwh",
+    "base_load_share",
+    "peak_share",
+    "peak_to_valley",
+    "weekend_ratio",
+    "spike_hours_pct",
+    "react_ex_ratio",
+    "pf_mean"
+  ],
+  "pca_explained_variance": [
+    0.378,
+    0.2387
+  ],
+  "evaluacion_modelos": [
+    {
+      "modelo": "KMeans (k=3)",
+      "k": 3,
+      "silhouette": 0.2177,
+      "calinski_harabasz": 7.81,
+      "davies_bouldin": 1.1206
+    },
+    {
+      "modelo": "Jerárquico Ward (k=3)",
+      "k": 3,
+      "silhouette": 0.1947,
+      "calinski_harabasz": 7.28,
+      "davies_bouldin": 1.172
+    },
+    {
+      "modelo": "GMM (k=3)",
+      "k": 3,
+      "silhouette": 0.2221,
+      "calinski_harabasz": 7.57,
+      "davies_bouldin": 1.2646
+    },
+    {
+      "modelo": "KMeans (k=4)",
+      "k": 4,
+      "silhouette": 0.266,
+      "calinski_harabasz": 9.94,
+      "davies_bouldin": 0.9406
+    },
+    {
+      "modelo": "Jerárquico Ward (k=4)",
+      "k": 4,
+      "silhouette": 0.2292,
+      "calinski_harabasz": 8.52,
+      "davies_bouldin": 0.9968
+    },
+    {
+      "modelo": "GMM (k=4)",
+      "k": 4,
+      "silhouette": 0.1881,
+      "calinski_harabasz": 6.19,
+      "davies_bouldin": 1.3447
+    },
+    {
+      "modelo": "KMeans (k=5)",
+      "k": 5,
+      "silhouette": 0.2516,
+      "calinski_harabasz": 9.45,
+      "davies_bouldin": 0.937
+    },
+    {
+      "modelo": "Jerárquico Ward (k=5)",
+      "k": 5,
+      "silhouette": 0.2455,
+      "calinski_harabasz": 9.13,
+      "davies_bouldin": 0.9597
+    },
+    {
+      "modelo": "GMM (k=5)",
+      "k": 5,
+      "silhouette": 0.1427,
+      "calinski_harabasz": 5.57,
+      "davies_bouldin": 1.3866
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "nombre": "Intensivo en Motores y Reactiva",
+      "descripcion": "Fuerte señal inductiva/reactiva en exceso que genera cobros adicionales y delata motores ineficientes.",
+      "n_hogares": 4,
+      "hogares": [
+        "H01",
+        "H02",
+        "H05",
+        "H16"
+      ],
+      "cons_mensual_prom_kwh": 99.4,
+      "base_load_share_prom": 58.4,
+      "peak_share_prom": 19.3,
+      "react_ex_ratio_prom": 15.2,
+      "pf_prom": 0.864
+    },
+    {
+      "cluster_id": 1,
+      "nombre": "Pico Nocturno Concentrado",
+      "descripcion": "Consumo moderado a alto concentrado en la franja crítica 6 p.m.–9 p.m., ideal para desplazamiento de carga.",
+      "n_hogares": 9,
+      "hogares": [
+        "H03",
+        "H04",
+        "H06",
+        "H07",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H17"
+      ],
+      "cons_mensual_prom_kwh": 137.9,
+      "base_load_share_prom": 32.3,
+      "peak_share_prom": 24.4,
+      "react_ex_ratio_prom": 12.8,
+      "pf_prom": 0.914
+    },
+    {
+      "cluster_id": 2,
+      "nombre": "Alto Consumo y Carga Permanente",
+      "descripcion": "Consumo mensual elevado con alta carga base (neveras/equipos 24/7) y fuerte potencial de ahorro.",
+      "n_hogares": 8,
+      "hogares": [
+        "H08",
+        "H09",
+        "H14",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22"
+      ],
+      "cons_mensual_prom_kwh": 194.8,
+      "base_load_share_prom": 37.7,
+      "peak_share_prom": 19.5,
+      "react_ex_ratio_prom": 11.5,
+      "pf_prom": 0.888
+    },
+    {
+      "cluster_id": 3,
+      "nombre": "Prosumidor con Desbalance Reactivo",
+      "descripcion": "Hogar con autogeneración solar pero con alta energía reactiva en exceso y bajo factor de potencia.",
+      "n_hogares": 1,
+      "hogares": [
+        "H15"
+      ],
+      "cons_mensual_prom_kwh": 97.0,
+      "base_load_share_prom": 59.4,
+      "peak_share_prom": 31.3,
+      "react_ex_ratio_prom": 85.4,
+      "pf_prom": 0.596
+    }
+  ]
+}

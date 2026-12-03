@@ -1,0 +1,123 @@
+{
+  "n_facturas_entrenamiento": 296,
+  "tasa_positiva_mora": 0.4831,
+  "modelo_seleccionado": "Random Forest",
+  "comparativa_modelos": [
+    {
+      "modelo": "Random Forest",
+      "group_roc_auc": 0.6701,
+      "group_pr_auc": 0.6594,
+      "group_brier": 0.2277,
+      "group_f1": 0.5747,
+      "time_roc_auc": 0.7237,
+      "time_pr_auc": 0.7261,
+      "time_brier": 0.2325
+    },
+    {
+      "modelo": "Gradient Boosting",
+      "group_roc_auc": 0.5868,
+      "group_pr_auc": 0.5285,
+      "group_brier": 0.2609,
+      "group_f1": 0.4962,
+      "time_roc_auc": 0.6864,
+      "time_pr_auc": 0.7092,
+      "time_brier": 0.2586
+    },
+    {
+      "modelo": "Regresión Logística (L2)",
+      "group_roc_auc": 0.5912,
+      "group_pr_auc": 0.5727,
+      "group_brier": 0.2653,
+      "group_f1": 0.562,
+      "time_roc_auc": 0.6477,
+      "time_pr_auc": 0.6625,
+      "time_brier": 0.2497
+    }
+  ],
+  "importancia_global": [
+    {
+      "feature": "facturas_previas_count",
+      "label": "Antigüedad en facturación",
+      "coef": -0.5509,
+      "abs_importance": 0.5509,
+      "direction": "Reduce riesgo"
+    },
+    {
+      "feature": "prev_mora_rate",
+      "label": "Historial previo de atrasos",
+      "coef": 0.4976,
+      "abs_importance": 0.4976,
+      "direction": "Aumenta riesgo"
+    },
+    {
+      "feature": "val_reactiva_exceso",
+      "label": "Cobro por energía reactiva en exceso",
+      "coef": 0.3037,
+      "abs_importance": 0.3037,
+      "direction": "Aumenta riesgo"
+    },
+    {
+      "feature": "prev_days_late_mean",
+      "label": "Promedio histórico de días de mora",
+      "coef": 0.2093,
+      "abs_importance": 0.2093,
+      "direction": "Aumenta riesgo"
+    },
+    {
+      "feature": "prev_intereses_mora_flag",
+      "label": "Cobro previo de intereses de mora",
+      "coef": 0.1764,
+      "abs_importance": 0.1764,
+      "direction": "Aumenta riesgo"
+    },
+    {
+      "feature": "payment_value",
+      "label": "Valor de la factura (COP)",
+      "coef": -0.1605,
+      "abs_importance": 0.1605,
+      "direction": "Reduce riesgo"
+    },
+    {
+      "feature": "cons_mes_norm_kwh",
+      "label": "Consumo mensual normalizado (kWh)",
+      "coef": 0.1388,
+      "abs_importance": 0.1388,
+      "direction": "Aumenta riesgo"
+    },
+    {
+      "feature": "prev_digital_rate",
+      "label": "Uso de pago digital (PSE)",
+      "coef": -0.1076,
+      "abs_importance": 0.1076,
+      "direction": "Reduce riesgo"
+    },
+    {
+      "feature": "peak_share_mes",
+      "label": "Concentración en hora pico",
+      "coef": -0.0818,
+      "abs_importance": 0.0818,
+      "direction": "Reduce riesgo"
+    },
+    {
+      "feature": "bill_vs_hist_ratio",
+      "label": "Incremento de factura vs promedio",
+      "coef": 0.0725,
+      "abs_importance": 0.0725,
+      "direction": "Aumenta riesgo"
+    },
+    {
+      "feature": "prev_mora_lag1",
+      "label": "Atraso en la factura anterior",
+      "coef": 0.0656,
+      "abs_importance": 0.0656,
+      "direction": "Aumenta riesgo"
+    },
+    {
+      "feature": "pf_mean",
+      "label": "Factor de potencia",
+      "coef": -0.0131,
+      "abs_importance": 0.0131,
+      "direction": "Reduce riesgo"
+    }
+  ]
+}

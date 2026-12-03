@@ -1,0 +1,46 @@
+{
+  "muestra_22_hogares": {
+    "consumo_mensual_total_kwh": 3293.5,
+    "ahorro_mensual_total_kwh": 319.6,
+    "ahorro_porcentual_promedio": 9.7,
+    "ahorro_anual_total_kwh": 3835.2,
+    "ahorro_anual_clientes_cop": 4808544.0,
+    "agua_preservada_m3_anual": 4602.2,
+    "co2_evitado_kg_anual": 1342.4
+  },
+  "frecuencia_recomendaciones_portafolio": {
+    "SOLAR_COMUNITARIA": 17,
+    "EFICIENCIA": 18,
+    "EPM_A_TU_PUERTA": 16,
+    "SOLAR": 9,
+    "PREPAGO": 5,
+    "SOLAR_BATERIAS": 1
+  },
+  "proyeccion_escalable_epm": {
+    "base_residencial_referencia": 2400000,
+    "factor_hidrico_m3_por_kwh": 1.2,
+    "escenarios": [
+      {
+        "adopcion_pct": 10,
+        "hogares_epm": 240000,
+        "ahorro_gwh_anual": 41.84,
+        "agua_preservada_millones_m3_anual": 50.21,
+        "ahorro_clientes_miles_millones_cop_anual": 52.5
+      },
+      {
+        "adopcion_pct": 25,
+        "hogares_epm": 600000,
+        "ahorro_gwh_anual": 104.6,
+        "agua_preservada_millones_m3_anual": 125.52,
+        "ahorro_clientes_miles_millones_cop_anual": 131.1
+      },
+      {
+        "adopcion_pct": 50,
+        "hogares_epm": 1200000,
+        "ahorro_gwh_anual": 209.19,
+        "agua_preservada_millones_m3_anual": 251.03,
+        "ahorro_clientes_miles_millones_cop_anual": 262.3
+      }
+    ]
+  }
+}

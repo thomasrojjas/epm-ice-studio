@@ -1,0 +1,31 @@
+# Secretos y variables de entorno (NUNCA subir)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Frontend build / deps
+frontend/node_modules/
+frontend/dist/
+
+# Archivos temporales, grabaciones y notas personales de producción
+higgsfield_import/
+video_raw/
+EPM-ICE-Studio-source.zip
+EPM_ICE_Studio_*.mp4
+GUION_VIDEO_5MIN.md
+PROMPT_HIGGSFIELD.md
+Vocabulario_EPM_Hackaton.pdf
+scripts/record_demo_clips.py
+scripts/build_preview_video.py
+scripts/analyze_recordings.py
+scripts/render_final_video.py
+.DS_Store
+Thumbs.db
